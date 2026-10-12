@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    FONT-SIZE: 1.6rem;
+    background-color: #dd9f9f;
+    color: #ececf0;
+
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main{
+    width: 85%;
+    margin: auto;
+    padding-bottom: 2rem;
+
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 3rem 0;
+}
+
+h2{
+    color: #ececf0;
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    margin: 3rem 0;
+}
+
+.btn{
+    border: none;
+    font-size: 1.6rem;
+    font-weight: bold;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+header,
+footer{
+    background-color: #e2a4a4;
+    color: #ececf0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+footer{
+    padding: 1rem 4rem;
+}
+
+.div-logo{
+    margin-left: 2rem;
+    font-weight: bold;
+}
+
+.LOGO,
+.header-nav a {
+    color: #f8f4f4;
+    text-decoration: none;
+    font-size: 2.5rem;
+    display: inline-block;
+    padding: 1rem;
+}
+
+.header-nav {
+    margin-right: 2rem;
+}
+
+.header-nav ul, footer .footer-list{
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.footer-list li{
+    padding: 0.5rem;
+    font-size: 4rem;
+    margin: 0.5rem;
+}
+
+.footer-list img{
+    width: 5rem;
+    padding: 0.5rem;
+    
+}
+ 
+
+/*HOME*/
+
+.inicio{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.inicio h1{
+    width: 100%;
+    text-align: center;
+}
+
+.parrafo {
+    width: 100%;
+    text-align: center;
+    font-size: 2rem;
+    padding: 3rem;
+}
+
+.contenedor-tarjetas{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    /*para que las tarjetas se acomoden en varias filas si no caben en una sola*/
+    flex-wrap: wrap;
+}
+
+.card{
+    background-color: #c79595;
+    width: 30rem;
+    border-radius: 1rem;
+        overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding-bottom: 2rem;
+}
+
+.card img {
+    width: 80%;
+    height: 80%;
+    object-fit: cover;
+}
+
+/*CONTACTO*/
+
+.form-contacto{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titulo-home{
+    margin: 2rem 0;
+}
+
+.formulario-contacto{
+    background-color: #c79595;
+    color: #ffffff;
+
+    width: 50%;
+    max-width: 50rem;
+
+    font-size: 2rem;
+    padding: 3rem;
+    border-radius: 1rem;
+}
+
+.grupo-input{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.grupo-input input, .grupo-input textarea{
+   width: 100%;
+   padding: 1rem;
+   font-size: 1.6rem;
+
+   color: #ffffff;
+   background-color: #c79595;
+   border: 2px solid #ececf0;
+   border-radius: 0.5rem;
+
+   outline: none;
+}
+
+.grupo-input textarea{
+    min-height: 10rem;
+    resize: vertical;  
+}
+
+
+/*media queries, margenes */
+@media (max-width: 600px){
+    header, 
+    footer{
+        flex-direction:column
+    }
+    .header-nav, 
+    .div-logo {
+        margin: 0;
+    }
+}
+
+
+
+
+
+
+
+img{
+    width: 2rem;
+
+}
