@@ -1,32 +1,32 @@
 [
     {
         "id": 1,
-        "nombre": "Producto 1",
+        "nombre": "Harry Potter y la piedra filosofal",
         "precio": 100,
         "img": "./img/piedrafilosofal.jpg"
     },
     {
         "id": 2,
-        "nombre": "Producto 2",
+        "nombre": "Harry Potter y la cámara secreta",
         "precio": 200,
         "img": "./img/camarasecreta.jpg"
     },
     {
         "id": 3,
-        "nombre": "Producto 3",
+        "nombre": "Harry Potter y el prisionero de Azkaban",
         "precio": 300,
         "img": "./img/harrypotteraskaban.jpg"
     },
     {
         "id": 4,
-        "nombre": "Producto 4",
+        "nombre": "Harry Potter y el caliz de fuego",
         "precio": 400,
         "img": "./img/calizdelfuegoo.jpg"
     },
     {
-        "id": 4,
-        "nombre": "Producto 4",
-        "precio": 400,
+        "id": 5,
+        "nombre": "Harry Potter y la orden del fenix",
+        "precio": 500,
         "img": "./img/ordendelfenix.jpg"
     }
 ]
