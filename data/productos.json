@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "nombre": "Producto 1",
+        "precio": 100,
+        "img": "./img/piedrafilosofal.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Producto 2",
+        "precio": 200,
+        "img": "./img/camarasecreta.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Producto 3",
+        "precio": 300,
+        "img": "./img/harrypotteraskaban.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Producto 4",
+        "precio": 400,
+        "img": "./img/calizdelfuegoo.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Producto 4",
+        "precio": 400,
+        "img": "./img/ordendelfenix.jpg"
+    }
+]

@@ -206,6 +206,21 @@ footer{
     min-height: 10rem;
     resize: vertical;  
 }
+    /*nuevocarrito*/
+.mensaje-carrito-vacio {
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 2rem;
+}
+.acciones-carrito {
+    margin-top: 2rem;
+}
+
+
+
+
+
+
 
 
 /*media queries, margenes */
